@@ -1,0 +1,348 @@
+{
+  "eventos": [
+    {
+      "id": 1,
+      "guild_id": "1257013634664497242",
+      "nombre": "OperaciÃ³n ExtinciÃ³n #2",
+      "tipo": "Matanza de todas las ceditas que encontremos recorriendo el mapa",
+      "fecha_hora_chile": "",
+      "dino": "Por definir",
+      "zona_inicio": "Por definir",
+      "zona_final": "Por definir",
+      "descripcion": "Extincion convoca a toda la manada.",
+      "objetivo": "Recorrer el mapa en manada. Cazar, dominar territorios y demostrar disciplina.",
+      "reglas": "Mantener formacion.\nSeguir indicaciones del lider.\nExploradores informan.\nNo abandonar la manada.\nRepresentar a Extincion.",
+      "frase": "La caza comienza. La era Por definir ha llegado.",
+      "imagen_url": "",
+      "estado": "abierto",
+      "asistencia": {},
+      "roles": {},
+      "votos_dino": {},
+      "created_by": "438187061976105021",
+      "created_at": "2026-06-04T20:35:19.814603+00:00",
+      "dinos_opciones": [
+        "Daspleto",
+        "Sucho",
+        "Megalanias",
+        "Pycnos",
+        "Achillo",
+        "Stego",
+        "Allosaurus",
+        "Concavenator",
+        "Tyrannotitan"
+      ],
+      "encuestas": [
+        {
+          "id": 1,
+          "tipo": "dino",
+          "titulo": "Dino principal del evento",
+          "opciones": [
+            {
+              "valor": "Daspleto",
+              "texto": "Daspleto"
+            },
+            {
+              "valor": "Sucho",
+              "texto": "Sucho"
+            },
+            {
+              "valor": "Megalanias",
+              "texto": "Megalanias"
+            },
+            {
+              "valor": "Pycnos",
+              "texto": "Pycnos"
+            },
+            {
+              "valor": "Achillo",
+              "texto": "Achillo"
+            },
+            {
+              "valor": "Stego",
+              "texto": "Stego"
+            },
+            {
+              "valor": "Allosaurus",
+              "texto": "Allosaurus"
+            },
+            {
+              "valor": "Concavenator",
+              "texto": "Concavenator"
+            },
+            {
+              "valor": "Tyrannotitan",
+              "texto": "Tyrannotitan"
+            }
+          ],
+          "votos": {
+            "438187061976105021": "Allosaurus",
+            "1235611093733343243": "Tyrannotitan",
+            "1118715577255604304": "Sucho"
+          },
+          "estado": "abierta",
+          "created_at": "2026-06-04T20:36:25.385047+00:00",
+          "canal_id": "1280626416270180425",
+          "mensaje_id": "1512193334339174400"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "guild_id": "1257013634664497242",
+      "nombre": "EXTINCIÃ“N DE LAS CERDITAS",
+      "tipo": "MATANZA O MIGRACIÃ“N",
+      "fecha_hora_chile": "",
+      "dino": "Por definir",
+      "zona_inicio": "Por definir",
+      "zona_final": "Por definir",
+      "descripcion": "Extincion convoca a toda la manada.",
+      "objetivo": "Recorrer el mapa en manada. Cazar, dominar territorios y demostrar disciplina.",
+      "reglas": "Mantener formacion.\nSeguir indicaciones del lider.\nExploradores informan.\nNo abandonar la manada.\nRepresentar a Extincion.",
+      "frase": "La manada decide. Extincion se organiza.",
+      "imagen_url": "",
+      "estado": "abierto",
+      "asistencia": {},
+      "roles": {},
+      "votos_dino": {},
+      "created_by": "438187061976105021",
+      "created_at": "2026-06-12T18:21:24.409527+00:00"
+    },
+    {
+      "id": 3,
+      "guild_id": "1257013634664497242",
+      "nombre": "MIGRACION DE CACERIA Y EXTERMINIO DE LAS CERDITAS",
+      "tipo": "Evento",
+      "fecha_hora_chile": "",
+      "dino": "Por definir",
+      "zona_inicio": "Por definir",
+      "zona_final": "Por definir",
+      "descripcion": "Extincion convoca a toda la manada.",
+      "objetivo": "Recorrer el mapa en manada. Cazar, dominar territorios y representar a Extincion.",
+      "reglas": "Mantener formacion.\nSeguir indicaciones del lider.\nExploradores informan.\nNo abandonar la manada.\nRepresentar a Extincion.",
+      "frase": "La manada decide. Extincion se organiza.",
+      "imagen_url": "",
+      "estado": "abierto",
+      "asistencia": {},
+      "roles": {},
+      "votos_dino": {},
+      "created_by": "438187061976105021",
+      "created_at": "2026-06-12T19:55:00+00:00",
+      "dinos_opciones": [
+        "Latenivenatrix",
+        "Megalania",
+        "Achillobator"
+      ],
+      "encuestas": [
+        {
+          "id": 1,
+          "tipo": "dino",
+          "titulo": "Dino principal del evento",
+          "opciones": [
+            {
+              "valor": "Latenivenatrix",
+              "texto": "Latenivenatrix"
+            },
+            {
+              "valor": "Megalania",
+              "texto": "Megalania"
+            },
+            {
+              "valor": "Achillobator",
+              "texto": "Achillobator"
+            }
+          ],
+          "votos": {
+            "legacy_megalania_1": "Megalania",
+            "legacy_megalania_2": "Megalania",
+            "legacy_megalania_3": "Megalania",
+            "legacy_megalania_4": "Megalania",
+            "legacy_megalania_5": "Megalania",
+            "legacy_achillo_1": "Achillobator",
+            "legacy_achillo_2": "Achillobator",
+            "1355650823635472566": "Megalania",
+            "438187061976105021": "Megalania"
+          },
+          "estado": "abierta",
+          "created_at": "2026-06-12T19:55:00+00:00",
+          "canal_id": "1396549221523521566",
+          "mensaje_id": "1515082254253162509"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "guild_id": "1257013634664497242",
+      "nombre": "Migración de Megarañas",
+      "tipo": "Matanza de cerditas",
+      "fecha_hora_chile": "2006-06-13T23:00:00",
+      "dino": "Megalania",
+      "zona_inicio": "Crater",
+      "zona_final": "Crater",
+      "descripcion": "🦎 EXTINCIÓN PRESENTA: MIGRACIÓN DE MEGALANIAS 🦎 La manada se reúne en Cráter para iniciar una migración hacia las zonas más concurridas del mapa: Sabana, Salinas, Colinas Verdes, Valle Verde, Sumidero, Arboleda y Llanuras, para finalmente regresar a Cráter y cerrar el evento con duelos. Durante todo el recorrido existirá una Reina, quien será la única autoridad del evento. Todos deberán obedecer sus órdenes, seguir su ruta y actuar según sus decisiones. Jerarquía del evento: 👑 Reina: decide a dónde vamos y qué hacemos. 🛡️ Guardia Real: protege a la Reina en todo momento. ⚔️ Soldados: obedecen únicamente a la Reina. 🦅 Reconocimiento: mínimo 2 Hatz para vigilar zonas y avisar amenazas. Regla clave: Si la Reina muere, el evento termina. Evento exitoso: Llegar vivos a Cráter y realizar duelos en honor a la Reina. UNIDOS. DISCIPLINADOS.",
+      "objetivo": "Recorrer el mapa en manada. Cazar, dominar territorios y demostrar disciplina.",
+      "reglas": "Mantener formacion.\nSeguir indicaciones del lider.\nExploradores informan.\nNo abandonar la manada.\nRepresentar a Extincion.",
+      "frase": "La caza comienza. La era Megalania ha llegado.",
+      "imagen_url": "https://cdn.discordapp.com/ephemeral-attachments/1512122533938204752/1515441106341462056/Megas.png?ex=6a2f0403&is=6a2db283&hm=0626f0ab92ee8aaf945cf625d97081bea7272f11745564f51fa0c5413ee17461&",
+      "estado": "abierto",
+      "asistencia": {
+        "438187061976105021": "Voy",
+        "1493127228257734788": "Voy",
+        "753508060504391710": "Voy",
+        "1468499312790208562": "Voy",
+        "1193381510145912886": "Voy",
+        "1113380791334993920": "Voy",
+        "1272388212798783530": "Tal vez",
+        "843253259934105680": "Tal vez",
+        "972891923046105138": "Tal vez",
+        "845269640069775405": "Voy"
+      },
+      "roles": {
+        "438187061976105021": "Guardia Real",
+        "753508060504391710": "Ejecutores",
+        "1493127228257734788": "Guardia Real",
+        "1468499312790208562": "Reina / Lider",
+        "1059374087715180584": "Guardia Real",
+        "936708874214453268": "Guardia Real",
+        "1193381510145912886": "Ejecutores",
+        "1452479179689037877": "Exploradores Hatz",
+        "1272388212798783530": "Reserva",
+        "972891923046105138": "Apoyo",
+        "845269640069775405": "Ejecutores"
+      },
+      "votos_dino": {},
+      "created_by": "438187061976105021",
+      "created_at": "2026-06-13T19:41:55.408818+00:00",
+      "canal_id": "1515419331226374154",
+      "mensaje_id": "1515436449783087235"
+    },
+    {
+      "id": 5,
+      "guild_id": "1257013634664497242",
+      "nombre": "LA DESTRUCCIÓN DE LAS CERDITAS",
+      "tipo": "MIGRACIÓN-MATANZA",
+      "fecha_hora_chile": "2020-06-27T23:00:00",
+      "dino": "Por definir",
+      "zona_inicio": "Por definir",
+      "zona_final": "Por definir",
+      "descripcion": "Extincion convoca a toda la manada.",
+      "objetivo": "Recorrer el mapa en manada. Cazar, dominar territorios y demostrar disciplina.",
+      "reglas": "Mantener formacion.\nSeguir indicaciones del lider.\nExploradores informan.\nNo abandonar la manada.\nRepresentar a Extincion.",
+      "frase": "La manada decide. Extincion se organiza.",
+      "imagen_url": "",
+      "estado": "abierto",
+      "asistencia": {},
+      "roles": {},
+      "votos_dino": {},
+      "created_by": "438187061976105021",
+      "created_at": "2026-06-26T01:16:45.382474+00:00",
+      "dinos_opciones": [
+        "Latenivenatrix",
+        "Styracosaurus",
+        "Amargasaurus",
+        "Allosaurus",
+        "Alioramus",
+        "Concavenator",
+        "Megalania",
+        "Tyrannotitan"
+      ],
+      "encuestas": [
+        {
+          "id": 1,
+          "tipo": "dino",
+          "titulo": "Dino principal del evento",
+          "opciones": [
+            {
+              "valor": "Latenivenatrix",
+              "texto": "Latenivenatrix"
+            },
+            {
+              "valor": "Styracosaurus",
+              "texto": "Styracosaurus"
+            },
+            {
+              "valor": "Amargasaurus",
+              "texto": "Amargasaurus"
+            },
+            {
+              "valor": "Allosaurus",
+              "texto": "Allosaurus"
+            },
+            {
+              "valor": "Alioramus",
+              "texto": "Alioramus"
+            },
+            {
+              "valor": "Concavenator",
+              "texto": "Concavenator"
+            },
+            {
+              "valor": "Megalania",
+              "texto": "Megalania"
+            },
+            {
+              "valor": "Tyrannotitan",
+              "texto": "Tyrannotitan"
+            }
+          ],
+          "votos": {
+            "734979562135486566": "Amargasaurus",
+            "753508060504391710": "Latenivenatrix",
+            "1205643910030950481": "Megalania",
+            "1468499312790208562": "Styracosaurus",
+            "1355650823635472566": "Amargasaurus",
+            "438187061976105021": "Styracosaurus",
+            "1235611093733343243": "Styracosaurus",
+            "764636891269693490": "Allosaurus",
+            "845269640069775405": "Amargasaurus",
+            "1118715577255604304": "Styracosaurus",
+            "1193381510145912886": "Styracosaurus",
+            "705985336995479672": "Styracosaurus"
+          },
+          "estado": "cerrada",
+          "created_at": "2026-06-26T01:18:26.304118+00:00",
+          "canal_id": "1396549221523521566",
+          "mensaje_id": "1519874452278607954",
+          "closed_at": "2026-06-26T20:36:01.791004+00:00",
+          "ganador": "Styracosaurus"
+        }
+      ],
+      "canal_id": "",
+      "mensaje_id": ""
+    },
+    {
+      "id": 6,
+      "guild_id": "1257013634664497242",
+      "nombre": "5",
+      "tipo": "Matanza",
+      "fecha_hora_chile": "2026-06-27T23:00:00",
+      "dino": "Styracosaurus",
+      "zona_inicio": "Crater",
+      "zona_final": "Crater",
+      "descripcion": "LA MARCHA DE LOS STYRAS  La tierra volverá a temblar...  Este sábado, la manada de Styracosaurus de EXTINCIÓN iniciará una marcha de guerra desde el Cráter del Impacto, recorriendo el mapa para imponer el dominio de la manada.  👑 Solo una Reina. 🛡️ Una sola manada. ⚔️ Un único objetivo: dominar el mapa.  📢 Organización de la manada  👑 1 Reina, máxima autoridad durante todo el evento.  🦅 Máximo 4 Exploradores (Hatzegopteryx), encargados de reconocer el terreno, informar amenazas y mantener contacto con la manada.  🛡️ 4 Guardias Reales, cuya misión será proteger a la Reina a cualquier costo.  🦏 Todos los demás serán Soldados, responsables de ejecutar las órdenes de la Reina y mantener la formación.  ⚠️ Si la Reina cae, el evento termina inmediatamente.  📍 Ruta de la marcha  ➡️ Pradera de Sabana ➡️ Salinas ➡️ Colinas Verdes ➡️ Valle Verde ➡️ Columnas ➡️ Llanuras ➡️ Cráter del Impacto (duelos finales)  ⏰ La reunión será 30 minutos antes del inicio en el Cráter del Impacto, donde se asignarán los roles y se organizará la formación.  🎨 El uso de la skin de guerra es obligatorio. Quien no la lleve será considerado una cerdita y podrá ser eliminado por la manada.  🕒 Horarios  🇨🇱 Chile: 23:00 hrs 🇦🇷 Argentina: 00:00 hrs 🇨🇴 Colombia: 22:00 hrs 🇲🇽 México: 21:00 hrs  🔥 EXTINCIÓN NO PIDE PERMISO. EXTINCIÓN TOMA LO QUE QUIERE.",
+      "objetivo": "Recorrer el mapa en manada. Cazar, dominar territorios y demostrar disciplina.",
+      "reglas": "Mantener formacion.\nSeguir indicaciones del lider.\nExploradores informan.\nNo abandonar la manada.\nRepresentar a Extincion.",
+      "frase": "La caza comienza. La era Styracosaurus ha llegado.",
+      "imagen_url": "https://cdn.discordapp.com/ephemeral-attachments/1512122533938204752/1520217839246643240/ChatGPT_Image_26_jun_2026_08_02_32_p.m..png?ex=6a4064b1&is=6a3f1331&hm=c7fcbcb98672a520f5e603438b10a23e4fe6331792f25975341a3f6c645743cf&",
+      "estado": "abierto",
+      "asistencia": {
+        "1355650823635472566": "Tal vez",
+        "1193381510145912886": "Voy",
+        "1312076531840974910": "Tal vez",
+        "1468499312790208562": "Voy",
+        "845269640069775405": "Llego tarde",
+        "753508060504391710": "Voy"
+      },
+      "roles": {
+        "1468499312790208562": "Ejecutores",
+        "845269640069775405": "Apoyo",
+        "753508060504391710": "Ejecutores",
+        "1193381510145912886": "Reina / Lider"
+      },
+      "votos_dino": {},
+      "created_by": "438187061976105021",
+      "created_at": "2026-06-27T00:02:58.136453+00:00",
+      "canal_id": "1515419331226374154",
+      "mensaje_id": "1520217913737347116"
+    }
+  ]
+}

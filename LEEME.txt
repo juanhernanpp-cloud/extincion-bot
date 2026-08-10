@@ -1,0 +1,103 @@
+﻿EXTINCION BOT
+
+Para iniciar:
+1. Abre INICIAR_BOT.bat
+2. Espera a que diga: Bot listo como ...
+
+Comandos principales:
+/perfil
+Muestra el medallero del usuario.
+
+/misroles
+Sirve para revisar que roles esta viendo el bot.
+
+/retar rival corona
+Pide un duelo por una corona libre.
+En el campo corona solo apareceran coronas sin rey actual.
+El reto se publica siempre en #duelos-rey.
+Ejemplos:
+/retar @Jugador styra
+/retar @Jugador stego
+/retar @Jugador Rey de los Rexes
+
+/retar_corona corona
+Busca automaticamente al duenio actual de esa corona y le envia el reto.
+En el campo corona solo apareceran coronas ocupadas.
+El rey regente puede aceptar el duelo o abdicar la corona.
+El reto se publica siempre en #duelos-rey.
+Ejemplos:
+/retar_corona rex
+/retar_corona daspleto
+/retar_corona styra
+
+/aceptar_duelo duelo_id
+El rival acepta el duelo.
+
+/rechazar_duelo duelo_id
+Solo lideres. Cancela un duelo pendiente.
+
+/ceder_corona duelo_id
+El rey regente abdica la corona al retador sin pelear.
+
+/duelos
+Muestra duelos pendientes o aceptados.
+
+/ganador duelo_id ganador
+Solo Lideres o Lideres Fundadores.
+Asigna la corona al ganador y se la quita a cualquier duenio anterior.
+
+/cancelar_duelo duelo_id
+Solo lideres. Cancela un duelo pendiente o aceptado.
+
+/salon_crear
+Solo lideres. Crea el mensaje oficial editable en #salon-de-reyes con imagen PNG del Salon.
+
+/salon_actualizar
+Solo lideres. Fuerza la actualizacion del Salon de Reyes y regenera la imagen.
+
+Importante:
+Para mover coronas automaticamente, el bot necesita permiso Gestionar roles.
+El rol del bot debe estar por encima de los roles de coronas en Discord.
+Los duelos se guardan en duelos.json junto al ejecutable.
+Si apagas el bot y lo vuelves a prender, los duelos pendientes y aceptados se mantienen.
+Los botones de duelos pendientes se restauran al iniciar el bot.
+Los duelos aceptados se pueden cerrar despues con /ganador duelo_id ganador.
+Cuando haya ganador o una abdicacion, el anuncio publico se envia al canal #duelos-rey.
+Al declarar ganador o abdicar, el mensaje del reto se borra y queda solo el anuncio final.
+El Salon de Reyes se guarda en salon_reyes.json y se actualiza automaticamente al cambiar una corona.
+
+Insignias personalizadas:
+Puedes agregar o reemplazar imagenes en la carpeta insignias que esta junto al ejecutable.
+El bot busca primero ahi y despues usa las imagenes internas.
+Asi tus insignias no se pierden cuando se actualiza el ejecutable.
+
+Comandos de eventos:
+/evento_crear
+Crea un borrador de evento. Puedes definir dino y horario despues con encuestas.
+
+/evento_dino
+Publica una encuesta con @everyone para elegir con que dino se hace el evento.
+
+/evento_horarios
+Publica una encuesta con @everyone para elegir horario. El bot convierte a Chile, Argentina, Colombia y Mexico CDMX.
+
+/evento_encuesta
+Crea una encuesta libre dentro del evento.
+
+/evento_cerrar_encuesta
+Cierra una encuesta y marca su ganador.
+
+/evento_aplicar_resultados
+Aplica al evento el dino y/o horario ganador de las encuestas cerradas.
+
+/evento_publicar
+Publica el anuncio del evento con @everyone y controles de asistencia, roles y dino.
+
+/evento_votar
+Permite votar por comando si el selector de Discord falla.
+
+/evento_lista
+Muestra inscritos, roles y votos del evento.
+
+/evento_cerrar, /evento_cancelar, /evento_resultado
+Gestionan el cierre, cancelacion y resultado final del evento.

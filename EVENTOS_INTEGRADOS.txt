@@ -1,0 +1,40 @@
+﻿EVENTOS INTEGRADOS
+==================
+
+Flujo recomendado:
+1. /evento_crear
+   Crea el borrador. No obliga a tener dino ni hora todavia.
+
+2. /evento_dino
+   Publica encuesta con @everyone para elegir el dino del evento.
+   El lider elige las opciones desde la lista de dinos.
+
+3. /evento_horarios
+   Publica encuesta con @everyone para elegir horario.
+   Cada opcion se escribe en horario de Chile: YYYY-MM-DD HH:MM
+   El bot muestra la conversion para Chile, Argentina, Colombia y Mexico CDMX.
+
+4. /evento_encuesta
+   Opcional. Sirve para crear otras encuestas dentro del mismo evento.
+
+5. /evento_cerrar_encuesta
+   Cierra una encuesta y deja ganador.
+
+6. /evento_aplicar_resultados
+   Aplica al evento el dino y/o horario ganador de las encuestas cerradas.
+
+7. /evento_publicar
+   Publica el anuncio del evento con @everyone, botones de asistencia, rol y voto de dino.
+
+Si a alguien no le funciona el selector para votar:
+/evento_votar evento_id encuesta_id opcion
+La opcion puede ser el numero de opcion o el texto exacto.
+Ejemplo: /evento_votar evento_id:1 encuesta_id:2 opcion:1
+
+Otros comandos:
+/evento_lista
+/evento_cerrar
+/evento_cancelar
+/evento_resultado
+
+Los datos se guardan en eventos.json.
