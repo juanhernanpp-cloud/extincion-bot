@@ -1,0 +1,11 @@
+.git/
+.cache/
+venv/
+__pycache__/
+*.pyc
+.env
+TOKEN.txt
+EXTINCION_BOT.exe
+_internal/
+dist/
+build/

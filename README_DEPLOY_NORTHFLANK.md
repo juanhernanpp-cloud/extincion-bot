@@ -1,11 +1,26 @@
-# EXTINCION BOT - Northflank
+# EXTINCION BOT - Hosting
 
 ## Importante
 
-No subas `TOKEN.txt` ni pegues tu token en GitHub. En Northflank agrega el token como secreto:
+No subas `TOKEN.txt` ni pegues tu token en GitHub. En el hosting agrega el token como variable de entorno:
 
 - Key: `DISCORD_TOKEN`
 - Value: tu token real del bot
+
+## Configuracion en Discloud
+
+El repositorio ya incluye `discloud.config`:
+
+```text
+NAME=extincion-bot
+TYPE=bot
+MAIN=bot.py
+RAM=512
+VERSION=latest
+APT=tools
+```
+
+En Discloud, usa el repo `juanhernanpp-cloud/extincion-bot` o sube el zip generado. En la configuracion agrega la variable de entorno `DISCORD_TOKEN` con el token real del bot.
 
 ## Configuracion en Northflank
 
