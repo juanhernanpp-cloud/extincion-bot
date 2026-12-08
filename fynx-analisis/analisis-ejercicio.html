@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FYNX · Analiza tu técnica</title>
+  <link rel="stylesheet" href="analisis-ejercicio.css" />
+</head>
+<body>
+  <main class="ae" id="app">
+    <header class="ae-head">
+      <a class="ae-back" href="cliente.html" aria-label="Volver">‹</a>
+      <div>
+        <p class="ae-kicker">FYNX</p>
+        <h1>Analiza tu técnica</h1>
+      </div>
+    </header>
+
+    <!-- Paso 1: elegir ejercicio y fuente -->
+    <section class="ae-setup" id="setup">
+      <h2>1. Elige el ejercicio</h2>
+      <div class="ae-chips" id="exerciseChips" role="radiogroup" aria-label="Ejercicio"></div>
+      <p class="ae-hint" id="cameraHint"></p>
+
+      <h2>2. ¿Cómo lo quieres analizar?</h2>
+      <div class="ae-actions">
+        <button class="ae-btn ae-btn-primary" id="btnCamera">📷 En vivo con la cámara</button>
+        <label class="ae-btn" for="videoFile">🎞️ Subir un video</label>
+        <input type="file" id="videoFile" accept="video/*" hidden />
+      </div>
+      <label class="ae-toggle"><input type="checkbox" id="voiceToggle" checked /> Correcciones por voz</label>
+
+      <p class="ae-disclaimer">
+        El análisis se hace en tu teléfono: el video no se sube a ningún servidor.
+        Es una guía automática y no reemplaza la revisión de tu entrenador FYNX.
+      </p>
+    </section>
+
+    <!-- Paso 2: análisis en curso -->
+    <section class="ae-stage" id="stage" hidden>
+      <div class="ae-view" id="view">
+        <video id="video" playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div class="ae-counter"><span id="repCount">0</span><small>reps</small></div>
+        <div class="ae-cue" id="cue" hidden></div>
+        <div class="ae-repflash" id="repFlash" hidden></div>
+        <div class="ae-loading" id="loading">Cargando el detector de postura…</div>
+      </div>
+      <div class="ae-stagebar">
+        <button class="ae-btn" id="btnFlip" hidden>🔄 Girar cámara</button>
+        <button class="ae-btn ae-btn-primary" id="btnStop">Terminar</button>
+      </div>
+    </section>
+
+    <!-- Paso 3: resultado -->
+    <section class="ae-result" id="result" hidden>
+      <div class="ae-score">
+        <div class="ae-ring" id="scoreRing"><span id="scorePct">0%</span></div>
+        <div>
+          <h2 id="scoreTitle"></h2>
+          <p id="scoreText"></p>
+        </div>
+      </div>
+      <h3>Qué mejorar</h3>
+      <ul class="ae-tips" id="tips"></ul>
+      <h3>Repetición por repetición</h3>
+      <ol class="ae-reps" id="repList"></ol>
+      <div class="ae-actions">
+        <button class="ae-btn ae-btn-primary" id="btnAgain">Analizar otra serie</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Para servir MediaPipe desde el propio servidor de FYNX (sin depender del CDN),
+    // define antes: window.FYNX_MEDIAPIPE = { lib: '/vendor/mediapipe/vision_bundle.mjs',
+    //   wasm: '/vendor/mediapipe/wasm', model: '/vendor/mediapipe/pose_landmarker_lite.task' };
+  </script>
+  <script type="module" src="analisis-ejercicio.js"></script>
+</body>
+</html>
